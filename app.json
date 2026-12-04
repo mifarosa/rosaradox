@@ -1,0 +1,29 @@
+{
+  "expo": {
+    "name": "ROSARADOX",
+    "slug": "rosaradox",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "backgroundColor": "#07080B",
+    "primaryColor": "#00F0FF",
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.rosaradox.game"
+    },
+    "android": {
+      "package": "com.rosaradox.game",
+      "predictiveBackGestureEnabled": false
+    },
+    "plugins": [
+      [
+        "expo-audio",
+        {
+          "microphonePermission": false,
+          "recordAudioAndroid": false,
+          "enableBackgroundPlayback": false
+        }
+      ]
+    ]
+  }
+}
